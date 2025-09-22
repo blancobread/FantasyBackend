@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    /* File Layout */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Node runtime */
+    "module": "NodeNext", // correct casing for ESM Node
+    "moduleResolution": "NodeNext",
+    "target": "ES2022", // or ESNext if you like
+    "lib": ["ES2022"],
+    "types": ["node"], // get Node globals (process, __dirname, etc.)
+
+    /* Output & Debugging */
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    /* Type Safety */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "skipLibCheck": true,
+
+    /* Style / Behavior */
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}
