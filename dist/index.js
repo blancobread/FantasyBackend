@@ -8,6 +8,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 const express_1 = __importDefault(require("express"));
 const cors_1 = __importDefault(require("cors"));
 const pino_1 = __importDefault(require("pino"));
+require("dotenv/config");
 // ----- Config / Env ----------------------------------------------------------
 const log = (0, pino_1.default)({ level: process.env.LOG_LEVEL || "info" });
 const PORT = Number(process.env.PORT || 3001);

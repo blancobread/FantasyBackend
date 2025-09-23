@@ -4,6 +4,7 @@
 import express, { Request, Response } from "express";
 import cors from "cors";
 import pino from "pino";
+import "dotenv/config";
 
 // ----- Config / Env ----------------------------------------------------------
 
