@@ -60,7 +60,7 @@ type SimpleMatchup = {
   week: number;
   home: SimpleSide;
   away: SimpleSide;
-  winner: "HOME" | "AWAY" | "TIE" | "UNDECIDED";
+  winner: "Winner" | "Ass" | "TIE" | "UNDECIDED";
 };
 
 function getTeamName(t: any, id?: number): string {
