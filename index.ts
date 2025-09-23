@@ -45,10 +45,9 @@ const app = express();
 app.use(
   cors({
     origin: [
+      "https://fantasy-c4zg2zm2z-christopher-blancos-projects.vercel.app",
       "http://localhost:5173",
-      "http://localhost:3000",
-      process.env.FRONTEND_ORIGIN || "",
-    ].filter(Boolean),
+    ],
   })
 );
 
